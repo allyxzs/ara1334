@@ -1,0 +1,13 @@
+{
+  "inspiration": {
+    "work": "Dom Casmurro",
+    "author": "Machado de Assis",
+    "theme": "jealousy and unreliable memory in a coastal town"
+  },
+  "form": "novella",
+  "tone": "melancholic",
+  "constraints": ["first-person narrator", "letters as documents", "no chapter over 4,500 words"],
+  "days": 14,
+  "session_minutes": 45,
+  "start_date": "2026-12-17"
+}
